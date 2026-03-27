@@ -1,0 +1,8 @@
+{
+  "name": "Smart Garbage Reporting System",
+  "description": "A platform for citizens to report garbage and authorities to manage waste collection efficiently.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
